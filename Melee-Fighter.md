@@ -6,7 +6,6 @@ I will implement each system below in Blueprints for rapid iteration on feel and
 Note:  This list will evolve as the project progresses.
 
 ▣ Implement a Basic Melee System that is fluid.
-
 ◻ Modify the melee system to incorporate combo attacks.
 ◻ Add UI elements to support the combo attack state / ability to attack.
 ◻ Add basic weapon pickups into the game and attach them to the player on overlap.
